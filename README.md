@@ -36,7 +36,7 @@ La dernière version est toujours disponible sur la page **[Dernière version](h
 | `OricalPDF-Portable-x.y.z.exe` | **Portable** : se lance sans installation, rien n'est installé. |
 | `SHA256SUMS.txt` | Empreintes SHA-256 pour [vérifier le téléchargement](#vérifier-le-téléchargement). |
 
-**Mise à jour :** lancer le nouvel installeur par-dessus l'ancien ; les réglages et la bibliothèque sont conservés. Orical PDF ne s'installe pas tout seul : la recherche de mise à jour se contente de signaler qu'une nouvelle version existe.
+**Mise à jour :** lancer le nouvel installeur par-dessus l'ancien ; les réglages, la bibliothèque et les documents sont conservés. Orical PDF ne s'installe pas tout seul : la recherche de mise à jour se contente de signaler qu'une nouvelle version existe.
 
 > **Avertissement de Windows au premier lancement**
 > Orical PDF n'est pas signé numériquement. Windows SmartScreen peut donc afficher « Windows a protégé votre ordinateur » au lancement de l'installeur ou de la version portable. Pour continuer : cliquer sur **« Informations complémentaires »**, puis sur **« Exécuter quand même »**. En cas de doute, vérifiez d'abord l'empreinte du fichier (voir plus bas).
@@ -52,14 +52,28 @@ La dernière version est toujours disponible sur la page **[Dernière version](h
 | **Fusion** | Plusieurs PDF en un, plages de pages, rotation par fichier, un signet par fichier |
 | **Impression** | Taille réelle (plans A1 / A0), marges, couleur / gris / noir et blanc |
 | **Comparaison** | Superposition deux couleurs, côte à côte, fondu, zones modifiées, comparaison du texte, rapport PDF |
-| **OCR** | Reconnaissance de texte en français et en anglais, sans réseau ; couche de texte invisible cherchable |
-| **Formulaires** | Remplissage des champs existants ; création de champs (texte, case, radio, listes, date) |
+| **Formulaires** | Remplissage des champs existants ; création de champs (texte, case, radio, listes, date) par l'extension intégrée « Formulaire » (active par défaut) |
 | **Caviardage** | Zones, recherche (mots, e-mail, téléphone, IBAN), application par rastérisation des pages, nettoyage des structures et métadonnées |
 | **Document** | Propriétés, protection par mot de passe, optimisation, export des pages en images |
 | **Enregistrement** | Annotations « Modifiables » (rééditables à la réouverture, PDF lisible partout) ou « Aplaties » (figées dans la page) |
 | **Windows** | « Ouvrir avec » pour les PDF ; un PDF ouvert alors qu'Orical PDF tourne s'ajoute en onglet |
 
 Interface en français. Aide intégrée : touche **F1**.
+
+## Nouveautés de la version 1.8.0
+
+- **Ruban** plus fin et plus aéré ; quand il est trop large pour la fenêtre, de petites flèches aux bords le font défiler, sans barre de défilement.
+- **Couleurs** : dans le panneau Propriétés, les couleurs Texte, Fond et Bordure sont indépendantes, chacune avec sa palette et ses couleurs récentes.
+- **Zoom** de 10 % à 1600 % (avant : 19 % à 375 %), barre de zoom progressive et pourcentage saisissable au clavier ; au fort zoom, seule la partie visible de la page est dessinée nette, ce qui utilise beaucoup moins de mémoire sur les grands plans.
+- **Objets entre pages** : un objet (note, texte, légende, forme, tampon, image, signature, mesure, champ de formulaire…) se glisse d'une page à une autre en gardant sa taille ; un seul Ctrl+Z annule le déplacement. Un objet qui dépasse de sa page reste sélectionnable et modifiable.
+- **Impression** : boîte simplifiée, les réglages moins courants sont regroupés dans « Options avancées ».
+- **Texte par-dessus une image** collée avec l'outil Texte ; raccourcis Ctrl+Maj+↑ et Ctrl+Maj+↓ pour mettre un objet au premier plan ou à l'arrière-plan.
+- **Mesure** : l'outil « Cote » remplace l'outil « Distance » ; les distances des fichiers existants restent affichées, modifiables et enregistrées.
+- **Formulaires** : la création de champs devient l'extension intégrée « Formulaire », livrée avec l'application, active par défaut et désactivable dans Réglages > Extensions.
+- **Installeur** : case « Utiliser Orical PDF par défaut pour ouvrir les PDF », qui ouvre à la fin de l'installation la page d'Orical PDF dans les paramètres Windows des applications par défaut.
+- **Recherche de mise à jour** : au plus une fois par jour calendaire, avec un nouvel essai à l'ouverture suivante en cas d'échec.
+
+Tous les changements, correctifs et points à savoir avant la mise à jour sont détaillés dans les [notes de la version 1.8.0](https://github.com/orical-app/OricalPDF/releases/tag/v1.8.0).
 
 ## Configuration requise
 
@@ -72,7 +86,7 @@ Interface en français. Aide intégrée : touche **F1**.
 Chaque version est accompagnée d'un fichier `SHA256SUMS.txt`. Pour vérifier que le fichier téléchargé est bien celui qui a été publié, calculez son empreinte SHA-256 (PowerShell, dans le dossier du téléchargement) :
 
 ```powershell
-Get-FileHash .\OricalPDF-Setup-1.7.3.exe -Algorithm SHA256
+Get-FileHash .\OricalPDF-Setup-1.8.0.exe -Algorithm SHA256
 ```
 
 Comparez la valeur obtenue avec la ligne correspondante de `SHA256SUMS.txt`. Les deux valeurs doivent être identiques (la casse des lettres ne compte pas). Si elles diffèrent, ne lancez pas le fichier et téléchargez-le de nouveau depuis la [page des versions](https://github.com/orical-app/OricalPDF/releases/latest).
