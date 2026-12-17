@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/orical-app/OricalPDF-releases/releases/latest"><img alt="Dernière version" src="https://img.shields.io/github/v/release/orical-app/OricalPDF-releases?label=version&color=E31414"></a>
-  <a href="https://github.com/orical-app/OricalPDF-releases/releases"><img alt="Téléchargements" src="https://img.shields.io/github/downloads/orical-app/OricalPDF-releases/total?label=t%C3%A9l%C3%A9chargements&color=E31414"></a>
+  <a href="https://github.com/orical-app/OricalPDF/releases/latest"><img alt="Dernière version" src="https://img.shields.io/github/v/release/orical-app/OricalPDF?label=version&color=E31414"></a>
+  <a href="https://github.com/orical-app/OricalPDF/releases"><img alt="Téléchargements" src="https://img.shields.io/github/downloads/orical-app/OricalPDF/total?label=t%C3%A9l%C3%A9chargements&color=E31414"></a>
   <img alt="Plateforme : Windows" src="https://img.shields.io/badge/plateforme-Windows-0078D4?logo=windows&logoColor=white">
 </p>
 
 <p align="center">
-  <a href="https://github.com/orical-app/OricalPDF-releases/releases/latest"><strong>Télécharger</strong></a> ·
+  <a href="https://github.com/orical-app/OricalPDF/releases/latest"><strong>Télécharger</strong></a> ·
   <a href="https://orical.app/orical-pdf.html">Site officiel</a> ·
   <a href="#fonctionnalités">Fonctionnalités</a> ·
   <a href="#vérifier-le-téléchargement">Vérifier le téléchargement</a>
@@ -28,7 +28,7 @@ Ce dépôt contient uniquement les **versions publiées** d'Orical PDF (installe
 
 ## Télécharger
 
-La dernière version est toujours disponible sur la page **[Dernière version](https://github.com/orical-app/OricalPDF-releases/releases/latest)**. Deux fichiers au choix :
+La dernière version est toujours disponible sur la page **[Dernière version](https://github.com/orical-app/OricalPDF/releases/latest)**. Deux fichiers au choix :
 
 | Fichier | Pour qui |
 |---|---|
@@ -75,7 +75,7 @@ Chaque version est accompagnée d'un fichier `SHA256SUMS.txt`. Pour vérifier qu
 Get-FileHash .\OricalPDF-Setup-1.7.3.exe -Algorithm SHA256
 ```
 
-Comparez la valeur obtenue avec la ligne correspondante de `SHA256SUMS.txt`. Les deux valeurs doivent être identiques (la casse des lettres ne compte pas). Si elles diffèrent, ne lancez pas le fichier et téléchargez-le de nouveau depuis la [page des versions](https://github.com/orical-app/OricalPDF-releases/releases/latest).
+Comparez la valeur obtenue avec la ligne correspondante de `SHA256SUMS.txt`. Les deux valeurs doivent être identiques (la casse des lettres ne compte pas). Si elles diffèrent, ne lancez pas le fichier et téléchargez-le de nouveau depuis la [page des versions](https://github.com/orical-app/OricalPDF/releases/latest).
 
 ## Confidentialité et fonctionnement hors-ligne
 
@@ -92,11 +92,11 @@ Son utilisation est régie par le **contrat de licence utilisateur final (CLUF /
 
 ## Assistance et signalements
 
-- Bogues et suggestions : les [issues de ce dépôt](https://github.com/orical-app/OricalPDF-releases/issues). Indiquez la version (Réglages > À propos) et votre version de Windows, et ne joignez aucun document confidentiel.
+- Bogues et suggestions : les [issues de ce dépôt](https://github.com/orical-app/OricalPDF/issues). Indiquez la version (Réglages > À propos) et votre version de Windows, et ne joignez aucun document confidentiel.
 - Questions : la [page de contact d'Orical](https://orical.app/contact.html) (contact@orical.app).
 
 ## Liens
 
 - Site officiel : [orical.app](https://orical.app)
 - Page d'Orical PDF : [orical.app/orical-pdf.html](https://orical.app/orical-pdf.html)
-- Toutes les versions : [Releases](https://github.com/orical-app/OricalPDF-releases/releases)
+- Toutes les versions : [Releases](https://github.com/orical-app/OricalPDF/releases)
